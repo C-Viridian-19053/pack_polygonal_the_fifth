@@ -1,0 +1,11 @@
+{
+    "id": "FlattenV",
+    "name": "Flatten V",
+    "description": "maybe i flattened here too long...",
+    "author": "Abby + HexagonalSyndrome",
+    "menuPriority": 0,
+    "selectable": true,
+    "styleId": "PVflattenTheFifthMenu",
+    "musicId": "[FlattenVIntro] NURKO, Cruel Youth - Too Long",
+    "luaFile": "Scripts/level/flatten/main.lua"
+}

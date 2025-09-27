@@ -1,0 +1,24 @@
+{
+    "id": "PVflattenTheFifthMenu",
+
+    "hue_min": 180,
+    "hue_max": 300,
+    "hue_ping_pong": true,
+    "hue_increment": 1.0,
+
+    "pulse_min": 0.0,
+    "pulse_max": 1.5,
+    "pulse_increment": 0.025,
+
+    "3D_depth": 0,
+    "3D_skew": 0,
+    "3D_spacing": 0,
+
+    "main": { "main": true, "dynamic": true, "value": [0, 0, 0, 255], "pulse": [0, 0, 0, 0] },
+    "cap_color": "main",
+
+    "colors":
+    [
+        { "dynamic": false, "dynamic_offset": false, "dynamic_darkness": 1.0, "value": [0, 0, 0, 255], "pulse": [0, 0, 0, 0]}
+    ]
+}

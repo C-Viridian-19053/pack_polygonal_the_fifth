@@ -1,0 +1,47 @@
+{
+    "disambiguator": "BF18-88C2-B9C3",
+    "name": "polygonal v",
+    "author": "HexagonalSyndrome",
+    "version": 1,
+    "priority": -555.555,
+
+    "dependencies":
+    [
+        {
+            "disambiguator": "ohvrvanilla",
+            "name": "base",
+            "author": "vittorio romeo",
+            "min_version": 1
+        },
+        {
+            "disambiguator": "library_march31osbasescripts",
+            "name": "march31os_scr_base",
+            "author": "march31onne",
+            "min_version": 1
+        },
+        {
+            "disambiguator": "library_march31osextbase",
+            "name": "march31os_ext_base",
+            "author": "march31onne",
+            "min_version": 1
+        },
+        {
+            "disambiguator": "library_polywall",
+            "name": "polywall",
+            "author": "syyrion",
+            "min_version": 2201
+        },
+        {
+            "disambiguator": "library_slider",
+            "name": "slider",
+            "author": "syyrion",
+            "min_version": 2006
+        },
+        {
+            "disambiguator": "library_extbase",
+            "name": "extbase",
+            "author": "syyrion",
+            "min_version": 1103
+        }
+    ]
+}
